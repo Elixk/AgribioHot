@@ -1,0 +1,381 @@
+{
+  "groups": [
+    {
+      "key": "company",
+      "name": "企业与科研机构",
+      "blurb": "追踪农机装备龙头、跨国种业集团、合成生物先锋与国家级农科/生科院所的最新突破与动向"
+    },
+    {
+      "key": "field",
+      "name": "技术与科学方向",
+      "blurb": "覆盖智慧农业工程与现代生物科学 6 大主区块、24 个细分方向的前沿进展"
+    },
+    {
+      "key": "genre",
+      "name": "内容形态与顶刊",
+      "blurb": "按科研突破、顶刊论文、智慧装备、田间示范案例、生物安全审批与产业观点分类浏览"
+    }
+  ],
+  "topics": [
+    {
+      "slug": "john-deere",
+      "name": "John Deere / 约翰迪尔",
+      "group": "company",
+      "entityId": "john-deere",
+      "aliases": ["Deere", "See & Spray"],
+      "definition": "全球农机巨头约翰迪尔的自动驾驶拖拉机、See & Spray 视觉精准喷洒系统及农场数字平台动态。"
+    },
+    {
+      "slug": "syngenta",
+      "name": "Syngenta / 先正达",
+      "group": "company",
+      "entityId": "syngenta",
+      "definition": "先正达集团在生物育种、基因编辑性状、植保创新、生物制剂及数字农业领域的研发与产业动作。"
+    },
+    {
+      "slug": "bayer-cropscience",
+      "name": "Bayer Crop Science / 拜耳作物科学",
+      "group": "company",
+      "entityId": "bayer-cropscience",
+      "aliases": ["Climate FieldView"],
+      "definition": "拜耳作物科学的矮秆玉米、生物育种管线、新型植保分子及 Climate FieldView 数字农业进展。"
+    },
+    {
+      "slug": "corteva",
+      "name": "Corteva / 科迪华",
+      "group": "company",
+      "entityId": "corteva",
+      "aliases": ["Pioneer", "先锋种业"],
+      "definition": "科迪华与先锋种业的 CRISPR 抗病作物、杂交育种技术、生物农资与全球种业布局。"
+    },
+    {
+      "slug": "dji-ag",
+      "name": "DJI Agriculture / 大疆农业",
+      "group": "company",
+      "entityId": "dji-ag",
+      "definition": "大疆农业 Agras 系列植保与播撒无人机、农田多光谱航测及全球精准飞防应用案例。"
+    },
+    {
+      "slug": "xag",
+      "name": "XAG / 极飞科技",
+      "group": "company",
+      "entityId": "xag",
+      "definition": "极飞科技农业无人飞机、无人车、农机自驾仪、智能水肥控制系统与无人农场实践。"
+    },
+    {
+      "slug": "bgi",
+      "name": "BGI / 华大集团",
+      "group": "company",
+      "entityId": "bgi",
+      "aliases": ["华大基因", "华大万物", "MGI"],
+      "definition": "华大集团在动植物时空组学、高通量基因测序、多年生稻及沙漠土壤化微生态领域的科研与转化。"
+    },
+    {
+      "slug": "caas",
+      "name": "CAAS / 中国农科院",
+      "group": "company",
+      "entityId": "caas",
+      "aliases": ["深圳农业基因组研究所", "AGIS"],
+      "definition": "中国农业科学院旗下各研究所的作物泛基因组、分子设计育种、重大病虫害防控与智能农机成果。"
+    },
+    {
+      "slug": "cas-igdb",
+      "name": "CAS-IGDB / 中科院遗传发育所",
+      "group": "company",
+      "entityId": "cas-igdb",
+      "aliases": ["中科院分子植物卓越中心", "CEMPS"],
+      "definition": "中国科学院遗传发育所与分子植物卓越中心在植物引导编辑、抗逆免疫、再生育种与合成生物学的顶刊突破。"
+    },
+    {
+      "slug": "usda",
+      "name": "USDA / 美国农业部",
+      "group": "company",
+      "entityId": "usda",
+      "aliases": ["USDA-ARS", "USDA-APHIS"],
+      "definition": "美国农业部农业研究局（ARS）科研进展、动植物卫生检验局（APHIS）基因编辑作物豁免审批及农业政策报告。"
+    },
+    {
+      "slug": "fao",
+      "name": "FAO / 联合国粮农组织",
+      "group": "company",
+      "entityId": "fao",
+      "definition": "联合国粮农组织关于全球粮食安全、气候韧性农业、跨境动植物疫病监测与农业可持续发展的官方发布。"
+    },
+    {
+      "slug": "ginkgo-bioworks",
+      "name": "Ginkgo Bioworks",
+      "group": "company",
+      "entityId": "ginkgo-bioworks",
+      "definition": "合成生物学平台企业 Ginkgo Bioworks 的细胞编程铸造厂、农业生物制剂合作管线及生物安全监测技术。"
+    },
+    {
+      "slug": "isomorphic-labs",
+      "name": "Isomorphic Labs / DeepMind Bio",
+      "group": "company",
+      "entityId": "isomorphic-labs",
+      "aliases": ["AlphaFold", "AlphaProteo"],
+      "definition": "DeepMind 与 Isomorphic Labs 在 AlphaFold、AlphaProteo 蛋白质结构预测与生物分子生成式 AI 上的前沿突破。"
+    },
+    {
+      "slug": "pairwise",
+      "name": "Pairwise",
+      "group": "company",
+      "entityId": "pairwise",
+      "definition": "农业基因编辑先锋 Pairwise 的 Fulcrum 碱基与引导编辑平台、无籽黑莓、高营养芥菜及主粮性状开发。"
+    },
+    {
+      "slug": "pivot-bio",
+      "name": "Pivot Bio",
+      "group": "company",
+      "entityId": "pivot-bio",
+      "definition": "基因编辑固氮微生物企业 Pivot Bio 的玉米小麦根际固氮菌剂研发、大田减氮增产数据与商业化进展。"
+    },
+    {
+      "slug": "indigo-ag",
+      "name": "Indigo Ag",
+      "group": "company",
+      "entityId": "indigo-ag",
+      "definition": "Indigo Ag 在内生微生物种子处理剂、再生农业土壤固碳项目及农业碳信用 MRV 核算上的实践。"
+    },
+    {
+      "slug": "illumina",
+      "name": "Illumina / 因美纳",
+      "group": "company",
+      "entityId": "illumina",
+      "definition": "高通量测序龙头 Illumina 的测序平台更新、农业基因组育种芯片及多组学检测工具动态。"
+    },
+    {
+      "slug": "longping",
+      "name": "隆平高科",
+      "group": "company",
+      "entityId": "longping",
+      "aliases": ["隆平生物"],
+      "definition": "隆平高科与隆平生物在杂交水稻、生物育种玉米大豆性状获批及国际种业布局的最新进展。"
+    },
+    {
+      "slug": "dabeinong",
+      "name": "大北农",
+      "group": "company",
+      "entityId": "dabeinong",
+      "aliases": ["大北农生物"],
+      "definition": "大北农集团在抗虫耐除草剂玉米大豆生物安全证书获批、智慧养猪及生物饲料领域的产业动态。"
+    },
+    {
+      "slug": "autonomous-agri-machinery",
+      "name": "无人农机与智能装备",
+      "group": "field",
+      "tags": ["无人农机"],
+      "definition": "北斗/RTK 厘米级导航无人驾驶拖拉机、智能联合收割机、大载重植保与播撒无人机及多机协同作业装备。"
+    },
+    {
+      "slug": "agri-robotics",
+      "name": "采摘除草机器人与具身智能",
+      "group": "field",
+      "tags": ["农业机器人"],
+      "definition": "面向果蔬柔性采摘、大田激光智能除草、表型巡检、自动授粉与修剪的农业具身智能与机器人系统。"
+    },
+    {
+      "slug": "precision-irrigation-fert",
+      "name": "精准灌溉与水肥一体化",
+      "group": "field",
+      "tags": ["精准灌溉"],
+      "definition": "基于作物蒸散发模型与根区传感的智能滴灌、变量施肥（VRA）、水肥药一体化闭环控制与节水工程方案。"
+    },
+    {
+      "slug": "postharvest-coldchain",
+      "name": "采后智能分选与冷链物流",
+      "group": "field",
+      "tags": ["采后冷链"],
+      "definition": "高光谱与近红外无损内外部品质分选、果蔬糖度酸度在线检测、气调保鲜技术与农产品全程数字冷链监控。"
+    },
+    {
+      "slug": "remote-sensing-gis",
+      "name": "卫星无人机遥感与估产",
+      "group": "field",
+      "tags": ["农业遥感"],
+      "definition": "多光谱/高光谱与合成孔径雷达（SAR）农情监测、大宗作物长势反演、干旱洪涝灾害评估及区域级产量预测模型。"
+    },
+    {
+      "slug": "agri-iot-sensors",
+      "name": "土壤气象传感与边缘物联网",
+      "group": "field",
+      "tags": ["农业物联网"],
+      "definition": "原位土壤氮磷钾与水分电导率传感器、植物穿戴式微流控生理传感、低功耗 LoRaWAN 农田组网与边缘端实时推断。"
+    },
+    {
+      "slug": "agri-llm-dss",
+      "name": "农业大模型与病虫害识别决策",
+      "group": "field",
+      "tags": ["农业大模型"],
+      "definition": "农学多模态大模型、田间病虫草害视觉早期识别、迁飞性害虫预测、作物生长模拟（DSSAT/APSIM）与农事处方图生成。"
+    },
+    {
+      "slug": "controlled-env-agri",
+      "name": "植物工厂与智能温室环控",
+      "group": "field",
+      "tags": ["植物工厂"],
+      "definition": "人工光植物工厂（PFAL）动态光配方、连栋玻璃温室光温水气肥多因子耦合环控算法、气雾栽培与设施园艺节能增效。"
+    },
+    {
+      "slug": "precision-livestock",
+      "name": "智慧养殖与疫病 AI 监测",
+      "group": "field",
+      "tags": ["智慧畜牧"],
+      "definition": "畜禽个体三维视觉估重、咳嗽声纹与红外热成像疫病早筛、发情行为识别、智能精准饲喂与牧场数字化环控系统。"
+    },
+    {
+      "slug": "smart-aquaculture",
+      "name": "深远海智能网箱与智慧水产",
+      "group": "field",
+      "tags": ["智慧水产"],
+      "definition": "工厂化循环水养殖系统（RAS）、深远海大型智能养殖工船与抗风浪网箱、水下双目鱼群生物量估算与溶解氧智能调控。"
+    },
+    {
+      "slug": "animal-genetics-health",
+      "name": "动物基因组选育与兽医生物制品",
+      "group": "field",
+      "tags": ["动物育种与疫苗"],
+      "definition": "猪牛羊禽高密度基因芯片与抗病分子育种、抗蓝耳病基因编辑育种、非洲猪瘟与禽流感 mRNA/亚单位疫苗及兽用生物制剂。"
+    },
+    {
+      "slug": "alt-protein-feed",
+      "name": "新型蛋白饲料与细胞培养肉",
+      "group": "field",
+      "tags": ["替代蛋白"],
+      "definition": "一碳气体（CO/CO2/甲醇）合成菌体蛋白饲料、昆虫蛋白与微藻饲料、豆粕减量替代营养配方及细胞培养肉技术。"
+    },
+    {
+      "slug": "gene-editing-crispr",
+      "name": "作物 CRISPR 与精准基因编辑",
+      "group": "field",
+      "tags": ["CRISPR基因编辑"],
+      "definition": "植物新型 Cas 核酸酶挖掘、碱基编辑、引导编辑（Prime Editing）、大片段精准插入、无外源 DNA 递送与再生体系突破。"
+    },
+    {
+      "slug": "molecular-ai-breeding",
+      "name": "全基因组选择与 AI 设计育种",
+      "group": "field",
+      "tags": ["设计育种"],
+      "definition": "主粮与经济作物泛基因组图谱、全基因组关联分析（GWAS）、多组学机器学习全基因组选择（GS）、单倍体与加速育种。"
+    },
+    {
+      "slug": "crop-stress-immunity",
+      "name": "作物抗逆抗病与光合效率",
+      "group": "field",
+      "tags": ["作物抗逆与光合"],
+      "definition": "作物耐盐碱、抗旱、耐极端高温冷害分子调控网络，植物免疫受体（NLR）抗病机制，C3/C4 光合改造与非豆科植物固氮。"
+    },
+    {
+      "slug": "soil-rhizosphere-microbiome",
+      "name": "土壤健康与根际微生物组",
+      "group": "field",
+      "tags": ["根际微生物组"],
+      "definition": "植物—根际促生菌（PGPR）—菌根真菌互作信号通路、人工合成微生物群落（SynComs）构建、土壤碳氮循环及生物修复。"
+    },
+    {
+      "slug": "ai-protein-mol-design",
+      "name": "AI 蛋白质设计与酶定向进化",
+      "group": "field",
+      "tags": ["AI蛋白质设计"],
+      "definition": "基于扩散模型与结构预测（AlphaFold/ESM/RFdiffusion）的从头蛋白质设计、工业与农业关键酶定向进化及 DNA/RNA 基础大模型。"
+    },
+    {
+      "slug": "synthetic-biology",
+      "name": "基因线路与合成细胞工厂",
+      "group": "field",
+      "tags": ["合成生物学"],
+      "definition": "微生物与植物底盘细胞代谢通量重构、动态生物传感器与基因逻辑门线路、高价值天然产物异源生物合成及人工染色体。"
+    },
+    {
+      "slug": "biomanufacturing-ferment",
+      "name": "精密发酵与生物农资制造",
+      "group": "field",
+      "tags": ["生物制造与农资"],
+      "definition": "RNA 生物农药（dsRNA 喷剂）、工程化固氮微生物肥料、植物生物刺激素、高密度连续精密发酵放大工艺及无细胞生物制造。"
+    },
+    {
+      "slug": "multi-omics-singlecell",
+      "name": "单细胞空间组学与生命科学仪器",
+      "group": "field",
+      "tags": ["单细胞与空间组学"],
+      "definition": "动植物单细胞转录组与空间代谢组学图谱、长读长高通量测序仪、自动化生物铸造厂（Biofoundry）及高通量表型组学成像装备。"
+    },
+    {
+      "slug": "biosafety-gmo-reg",
+      "name": "基因编辑审批与生物安全监管",
+      "group": "field",
+      "tags": ["生物安全审批"],
+      "definition": "农业用基因编辑生物安全证书与转基因品种审定、USDA-APHIS/FDA 豁免审查、欧盟 NGT 立法进程及合成生物安全监管。"
+    },
+    {
+      "slug": "agri-policy-foodsec",
+      "name": "粮食安全战略与农业政策",
+      "group": "field",
+      "tags": ["粮食安全政策"],
+      "definition": "种业振兴与高标准农田建设政策、FAO 与各国粮食供需报告、智能农机购置与应用补贴、跨境农产品贸易与检疫标准。"
+    },
+    {
+      "slug": "agritech-biotech-funding",
+      "name": "农科与生科投融资及巨头并购",
+      "group": "field",
+      "tags": ["农科生科投融资"],
+      "definition": "全球智慧农业、生物育种与合成生物学初创企业融资、跨国农化种业巨头财报、管线授权合作与并购重组。"
+    },
+    {
+      "slug": "climate-carbon-regen",
+      "name": "再生农业、碳汇计量与气候适应",
+      "group": "field",
+      "tags": ["再生农业与碳汇"],
+      "definition": "保护性耕作与再生农业实践、农田土壤有机碳（SOC）固存、农业温室气体减排与碳信用 MRV 核算体系、气候韧性农业。"
+    },
+    {
+      "slug": "major-breakthroughs",
+      "name": "前沿科研突破",
+      "group": "genre",
+      "tags": ["科研突破"],
+      "definition": "作物与动物基因编辑、抗逆光合机理、AI 蛋白质设计、合成细胞工厂及农业具身智能的重大实验突破与里程碑。"
+    },
+    {
+      "slug": "top-journals-preprints",
+      "name": "顶刊与预印本论文",
+      "group": "genre",
+      "tags": ["论文/研究", "开源/数据集"],
+      "definition": "发表于 Nature Biotechnology、Nature Plants、Nature Food、Molecular Plant 及 bioRxiv/arXiv 的高价值论文与开源基因组数据集。"
+    },
+    {
+      "slug": "smart-equip-bioproducts",
+      "name": "智慧装备与生科产品",
+      "group": "genre",
+      "tags": ["装备/产品"],
+      "definition": "无人农机、农业机器人、遥感与物联网硬件、生命科学仪器、生物农药、固氮菌剂及新品种性状的正式发布与上市。"
+    },
+    {
+      "slug": "field-trials-yield",
+      "name": "田间示范与测产验收",
+      "group": "genre",
+      "tags": ["田间落地", "评测/测产"],
+      "definition": "具有明确亩产增幅、节水减肥比例、作业效率或成本降幅数据的真实大田试验、智慧农场示范与专家组测产验收。"
+    },
+    {
+      "slug": "biosafety-policy-approvals",
+      "name": "政策法规与安全审批",
+      "group": "genre",
+      "tags": ["政策/审批", "生物安全审批", "粮食安全政策"],
+      "definition": "各国农业部与监管机构的基因编辑/转基因安全证书批准清单、品种审定公告、种业补贴及全球粮食安全战略报告。"
+    },
+    {
+      "slug": "industry-deals",
+      "name": "企业动态与投融资",
+      "group": "genre",
+      "tags": ["产业动态", "农科生科投融资"],
+      "definition": "农科与生科赛道初创融资、跨国巨头财报与管线合作、产能扩建及种业农化并购交易。"
+    },
+    {
+      "slug": "tech-guides-opinions",
+      "name": "技术实践与行业观点",
+      "group": "genre",
+      "tags": ["技术实践", "行业观点"],
+      "definition": "一线科研与工程团队的生信工具链实践、环控水肥调优复盘，以及首席科学家与产业负责人的深度访谈与研判。"
+    }
+  ]
+}

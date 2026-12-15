@@ -1,0 +1,2813 @@
+{
+  "sources": [
+    {
+      "id": "rss-yntw-sugar",
+      "name": "云南糖网 · 中国甘蔗与糖业资讯",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.yntw.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 30,
+      "tags": [
+        "专业媒体",
+        "甘蔗与糖业"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-yngzs-sugarcane",
+      "name": "云南省农业科学院甘蔗研究所 · 新闻中心",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.yngzs.net/news/1/",
+        "parseMode": "html",
+        "itemSelector": "div.e_container-3",
+        "linkSelector": "p.s_title a",
+        "titleSelector": "p.s_title a",
+        "publishedAtSelector": "p.e_timeFormat-4",
+        "publishedAtUtcOffset": "+08:00",
+        "detail": {
+          "maxFetches": 8
+        },
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "官方科研",
+        "甘蔗育种与植保"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-jsr-sugarcane",
+      "name": "Journal of Sugarcane Research (ICAR-SBI)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://epubs.icar.org.in/index.php/JSR/gateway/plugin/WebFeedGatewayPlugin/rss2",
+        "_aihot": {
+          "initialBackfillLimit": 15
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "核心期刊",
+        "甘蔗科研与育种"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-sugar-tech",
+      "name": "Sugar Tech · Springer Sugarcane Journal (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/0974-0740/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=10",
+        "mode": "json_api",
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "核心期刊",
+        "甘蔗遗传与蔗糖工艺"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-cultivar-br",
+      "name": "Revista Cultivar · 巴西糖业与农机产业新闻",
+      "kind": "web_list",
+      "config": {
+        "url": "https://revistacultivar.com/home",
+        "parseMode": "html",
+        "itemSelector": "article:has(a[href*=\"/news/\"])",
+        "linkSelector": "a",
+        "titleSelector": "h3",
+        "allowUrlPrefixes": [
+          "https://revistacultivar.com/news/",
+          "https://revistacultivar.com/articles/"
+        ],
+        "detail": {
+          "maxFetches": 8,
+          "publishedAtSelector": "time[datetime]"
+        },
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "专业媒体",
+        "甘蔗与巴西农业"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-chinimandi",
+      "name": "ChiniMandi · Global Sugar & Sugarcane News",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.chinimandi.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 45,
+      "tags": [
+        "专业媒体",
+        "甘蔗与生物乙醇"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-ragus-sugar",
+      "name": "Ragus · Global Sugar & Cane Developments",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://ragus.co.uk/feed",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "专业媒体",
+        "蔗糖加工与供应链"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sugar-assoc",
+      "name": "The Sugar Association",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.sugar.org/feed/?post_type=sugarnews",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "行业机构",
+        "糖料作物"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "atom-arxiv-sugarcane",
+      "name": "arXiv · Sugarcane & Saccharum Preprints",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://export.arxiv.org/api/query?search_query=all:sugarcane+OR+all:Saccharum&sortBy=submittedDate&sortOrder=descending&max_results=20",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "预印本",
+        "甘蔗科研与遥感"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-sugarcane",
+      "name": "Crossref · Sugarcane Peer-Reviewed Research (incl. Sugar Tech)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/works?query.title=sugarcane&filter=type:journal-article,has-abstract:true&sort=deposited&order=desc&rows=20&mailto=ops@agribiohot.example",
+        "mode": "json_api",
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "学术检索",
+        "甘蔗论文与育种"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-compag",
+      "name": "Computers and Electronics in Agriculture (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/01681699",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "顶级期刊",
+        "智慧农机与农业AI"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-smartag",
+      "name": "Smart Agricultural Technology (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/27723755",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "核心期刊",
+        "智慧农业与传感器"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-aiag",
+      "name": "Artificial Intelligence in Agriculture (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/25897217",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "核心期刊",
+        "农业大模型与视觉决策"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-biosys",
+      "name": "Biosystems Engineering (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/15375110",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "顶级期刊",
+        "农业工程与机器人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-indcrops",
+      "name": "Industrial Crops and Products (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/09266690",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "核心期刊",
+        "甘蔗等经济作物与生物质"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-fieldcrops",
+      "name": "Field Crops Research (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/03784290",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "顶级期刊",
+        "大田作物耕作与生理"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-cropj",
+      "name": "The Crop Journal · 作物学报英文版 (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/22145141",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "caas",
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "顶级期刊",
+        "中国作物科学"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-tips",
+      "name": "Trends in Plant Science (Cell / Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/13601385",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "植物科学综述"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-biotechadv",
+      "name": "Biotechnology Advances (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/07349750",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "生物制造与生物技术"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-meteng",
+      "name": "Metabolic Engineering (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/10967176",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "代谢工程与合成生物"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-atom-arxiv-smartagri",
+      "name": "arXiv · Smart Farming & Agri-Robotics Preprints",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://export.arxiv.org/api/query?search_query=all:%22precision+agriculture%22+OR+all:%22smart+farming%22+OR+all:%22agricultural+robotics%22&sortBy=submittedDate&sortOrder=descending&max_results=20",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "预印本",
+        "精准农业与机器人"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-future-farming",
+      "name": "Future Farming",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.futurefarming.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 45,
+      "tags": [
+        "专业媒体",
+        "智慧农机与机器人"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-globalagtech-wp",
+      "name": "Global Ag Tech Initiative (PrecisionAg)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://www.globalagtechinitiative.com/wp-json/wp/v2/posts?per_page=10",
+        "mode": "json_api",
+        "titlePaths": [
+          "title.rendered"
+        ],
+        "urlTemplate": "{raw:link}",
+        "summaryPaths": [
+          "excerpt.rendered"
+        ],
+        "publishedAtPath": "date_gmt",
+        "publishedAtUtcOffset": "+00:00",
+        "externalIdPath": "id",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 45,
+      "tags": [
+        "专业媒体",
+        "精准农业与农机"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-dji-ag-newsroom",
+      "name": "DJI Agriculture · 大疆农业品牌资讯",
+      "kind": "json_list",
+      "config": {
+        "url": "https://ag.dji.com/cn/mobile/newsroom",
+        "mode": "html_json_key",
+        "jsonKey": "news_reports",
+        "titlePaths": [
+          "title"
+        ],
+        "urlTemplate": "https://ag.dji.com/cn/newsroom/{slug}",
+        "summaryPaths": [
+          "excerpt"
+        ],
+        "publishedAtPath": "published_at",
+        "publishedAtUtcOffset": "+08:00",
+        "externalIdPath": "slug",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": "dji-ag",
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "厂商官方",
+        "农业无人机与智能装备"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-hortidaily",
+      "name": "HortiDaily · Global Greenhouse & Controlled Environment",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.hortidaily.com/",
+        "parseMode": "html",
+        "itemSelector": "a:has(article)",
+        "linkSelector": "a",
+        "titleSelector": "h2",
+        "allowUrlPrefixes": [
+          "https://www.hortidaily.com/article/"
+        ],
+        "detail": {
+          "maxFetches": 8
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "专业媒体",
+        "设施农业与温室环控"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-verticalfarmdaily",
+      "name": "VerticalFarmDaily · Indoor & Vertical Farming",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.verticalfarmdaily.com/",
+        "parseMode": "html",
+        "itemSelector": "a:has(article)",
+        "linkSelector": "a",
+        "titleSelector": "h2",
+        "allowUrlPrefixes": [
+          "https://www.verticalfarmdaily.com/article/"
+        ],
+        "detail": {
+          "maxFetches": 8
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "专业媒体",
+        "垂直农场与植物工厂"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-croplife",
+      "name": "CropLife",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.croplife.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "专业媒体",
+        "精准农化与数字农业"
+      ],
+      "enabled": false,
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-farmprogress",
+      "name": "Farm Progress",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.farmprogress.com/rss.xml",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "专业媒体",
+        "大田农机与农业管理"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-agdaily",
+      "name": "AGDAILY",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.agdaily.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "专业媒体",
+        "农技装备与农场实践"
+      ],
+      "enabled": false,
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-agfundernews",
+      "name": "AgFunderNews",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://agfundernews.com/feed",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 45,
+      "tags": [
+        "专业媒体",
+        "农业科技与投融资"
+      ],
+      "enabled": false,
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-aphis-news",
+      "name": "USDA-APHIS · Animal & Plant Health News",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.aphis.usda.gov/news",
+        "parseMode": "html",
+        "itemSelector": ".c-view--latest-updates .c-view__row",
+        "linkSelector": ".views-field-title a",
+        "titleSelector": ".views-field-title a",
+        "publishedAtSelector": ".views-field-field-publish-date-time",
+        "allowUrlPrefixes": [
+          "https://www.aphis.usda.gov/news/"
+        ],
+        "detail": {
+          "maxFetches": 8
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "usda",
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "官方机构",
+        "农业生物安全与检疫"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-irri-news",
+      "name": "IRRI · International Rice Research Institute",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.irri.org/rss.xml",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "官方科研",
+        "水稻育种与气候韧性"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-fao-news",
+      "name": "UN FAO · Food and Agriculture Organization News",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.fao.org/feeds/fao-newsroom-rss",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "fao",
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "官方机构",
+        "粮食安全"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-nature-biotech",
+      "name": "Nature Biotechnology (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1546-1696/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=10",
+        "mode": "json_api",
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "顶级期刊",
+        "生物技术与合成生物"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-plantcom",
+      "name": "Plant Communications",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/25903462",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "顶级期刊",
+        "植物科学与育种"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-nature-sustain",
+      "name": "Nature Sustainability",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.nature.com/natsustain.rss",
+        "ingestNoiseFilter": {
+          "titleWords": [
+            "agriculture",
+            "agricultural",
+            "agronomy",
+            "crop",
+            "crops",
+            "farming",
+            "plant",
+            "plants",
+            "soil",
+            "soils",
+            "wheat",
+            "rice",
+            "maize",
+            "sugarcane",
+            "food",
+            "irrigation",
+            "biodiversity",
+            "biomass",
+            "fertilizer",
+            "fertilizers",
+            "drought",
+            "land"
+          ]
+        },
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "顶级期刊",
+        "农业可持续发展"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-nature-commsbio",
+      "name": "Communications Biology",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.nature.com/commsbio.rss",
+        "ingestNoiseFilter": {
+          "titleWords": [
+            "agriculture",
+            "agricultural",
+            "agronomy",
+            "crop",
+            "crops",
+            "farming",
+            "plant",
+            "plants",
+            "soil",
+            "soils",
+            "wheat",
+            "rice",
+            "maize",
+            "sugarcane",
+            "genomics",
+            "genomic",
+            "armyworm",
+            "trichoderma",
+            "rhizosphere",
+            "microbiome",
+            "photosynthesis",
+            "fungi",
+            "pathogen",
+            "pathogens"
+          ]
+        },
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "顶级期刊",
+        "生物科学"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-nature-machintell",
+      "name": "Nature Machine Intelligence",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.nature.com/natmachintell.rss",
+        "ingestNoiseFilter": {
+          "titleWords": [
+            "agriculture",
+            "agricultural",
+            "agronomy",
+            "crop",
+            "crops",
+            "farming",
+            "plant",
+            "plants",
+            "soil",
+            "soils",
+            "wheat",
+            "rice",
+            "maize",
+            "sugarcane",
+            "phenotyping",
+            "irrigation",
+            "livestock",
+            "biomolecular",
+            "biological",
+            "protein",
+            "proteins",
+            "genomics"
+          ]
+        },
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "顶级期刊",
+        "智慧农业"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-nature-plants",
+      "name": "Nature Plants",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.nature.com/nplants.rss",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "顶级期刊",
+        "植物科学与育种"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-nature-food",
+      "name": "Nature Food",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.nature.com/natfood.rss",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "顶级期刊",
+        "农业系统与粮食安全"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-nature-genetics",
+      "name": "Nature Genetics",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.nature.com/ng.rss",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "顶级期刊",
+        "多倍体基因组与遗传"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-nature-comms",
+      "name": "Nature Communications",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.nature.com/ncomms.rss",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "顶级期刊",
+        "多学科生科突破"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-science-aaas",
+      "name": "Science · AAAS",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "顶级期刊",
+        "科学前沿"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-pnas",
+      "name": "PNAS · Proceedings of the National Academy of Sciences",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "植物与农业科学"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-molecular-plant",
+      "name": "Molecular Plant (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1674-2052/works?filter=from-pub-date:2026-06-01&sort=published&order=desc&rows=10",
+        "mode": "json_api",
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "顶级期刊",
+        "分子植物学"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-new-phytologist",
+      "name": "New Phytologist (Wiley)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://nph.onlinelibrary.wiley.com/feed/14698137/most-recent",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "顶级期刊",
+        "植物生态与营养调控"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-plant-physiology",
+      "name": "Plant Physiology · ASPB / OUP (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1532-2548/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=10",
+        "mode": "json_api",
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "植物生理与代谢调控"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-frontiers-plant-science",
+      "name": "Frontiers in Plant Science",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.frontiersin.org/journals/plant-science/rss",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "核心期刊",
+        "植物科学与育种"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-frontiers-agronomy",
+      "name": "Frontiers in Agronomy",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.frontiersin.org/journals/agronomy/rss",
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "核心期刊",
+        "智慧农艺与耕作"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-frontiers-sfs",
+      "name": "Frontiers in Sustainable Food Systems",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.frontiersin.org/journals/sustainable-food-systems/rss",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "核心期刊",
+        "可持续农业与减碳"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-biorxiv-plant-biology",
+      "name": "bioRxiv · Plant Biology",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://connect.biorxiv.org/biorxiv_xml.php?subject=plant_biology",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "预印本",
+        "植物生物学"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-biorxiv-synbio",
+      "name": "bioRxiv · Synthetic Biology",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://connect.biorxiv.org/biorxiv_xml.php?subject=synthetic_biology",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "预印本",
+        "合成生物学"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-biorxiv-genomics",
+      "name": "bioRxiv · Genomics",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "预印本",
+        "基因组学"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-biorxiv-bioinformatics",
+      "name": "bioRxiv · Bioinformatics",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://connect.biorxiv.org/biorxiv_xml.php?subject=bioinformatics",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "预印本",
+        "生物信息与AI4Bio"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-arxiv-qbio",
+      "name": "arXiv · Quantitative Biology (q-bio)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.arxiv.org/rss/q-bio",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "预印本",
+        "定量生物与AI4Bio"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-gen-news",
+      "name": "GEN · Genetic Engineering & Biotechnology News",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.genengnews.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "专业媒体",
+        "基因工程与生物技术"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sciencedaily-agri",
+      "name": "ScienceDaily · Agriculture & Food",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.sciencedaily.com/rss/plants_animals/agriculture_and_food.xml",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "科学媒体",
+        "农业与食品科学"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sciencedaily-biotech",
+      "name": "ScienceDaily · Biotechnology & GMO",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "科学媒体",
+        "生物技术与育种"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-physorg-biology",
+      "name": "Phys.org · Biology News",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://phys.org/rss-feed/biology-news/",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "科学媒体",
+        "生物学"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-physorg-plants-animals",
+      "name": "Phys.org · Plants & Animals",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://phys.org/rss-feed/biology-news/plants-animals/",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "科学媒体",
+        "动植物科学"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-plant-cell",
+      "name": "The Plant Cell · ASPB / OUP (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1532-298X/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "植物分子与细胞生物学"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-tag",
+      "name": "Theoretical and Applied Genetics · TAG (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1432-2242/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "作物分子设计与育种"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-pbj",
+      "name": "Plant Biotechnology Journal · PBJ (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1467-7652/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "作物基因编辑与生物育种"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-hort-research",
+      "name": "Horticulture Research · 园艺研究 (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/2052-7276/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "园艺作物遗传育种"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-wiley-plant-journal",
+      "name": "The Plant Journal (Wiley)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://onlinelibrary.wiley.com/feed/1365313X/most-recent",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "核心期刊",
+        "植物分子遗传"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-precision-ag",
+      "name": "Precision Agriculture · Springer (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1385-2256/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "精准农业与遥感"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-agwater",
+      "name": "Agricultural Water Management (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/03783774",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "核心期刊",
+        "精准灌溉与水肥"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-soiltill",
+      "name": "Soil and Tillage Research (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/01671987",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "核心期刊",
+        "保护性耕作与土壤工程"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-agsys",
+      "name": "Agricultural Systems (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/0308521X",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "核心期刊",
+        "农业系统与作物模型"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-aquaculture",
+      "name": "Aquaculture (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/00448486",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "核心期刊",
+        "智慧水产与养殖育种"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-biorxiv-microbiology",
+      "name": "bioRxiv · Microbiology",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "预印本",
+        "根际微生物与植物病理"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-cas-igdb",
+      "name": "中科院遗传与发育生物学研究所 · 科研进展",
+      "kind": "web_list",
+      "config": {
+        "url": "https://genetics.cas.cn/dtxw/kyjz/",
+        "parseMode": "html",
+        "itemSelector": "li.row",
+        "linkSelector": ".col-news-title a",
+        "titleSelector": ".col-news-title a",
+        "publishedAtSelector": ".col-news-date",
+        "publishedAtUtcOffset": "+08:00",
+        "allowUrlPrefixes": [
+          "https://genetics.cas.cn/dtxw/kyjz/"
+        ],
+        "detail": {
+          "maxFetches": 8
+        },
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "cas-igdb",
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "官方科研",
+        "基因编辑与植物遗传"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-caas-nkyw",
+      "name": "中国农业科学院 · 农科要闻",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.caas.cn/xwzx/nkyw/index.htm",
+        "parseMode": "html",
+        "itemSelector": "li:has(div.time)",
+        "linkSelector": "a.title",
+        "titleSelector": "a.title",
+        "publishedAtRegex": "date\\s*=\\s*'([^']+)'",
+        "publishedAtUtcOffset": "+08:00",
+        "allowUrlPrefixes": [
+          "https://www.caas.cn/xwzx/"
+        ],
+        "detail": {
+          "maxFetches": 6
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "caas",
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "官方科研",
+        "中国农业科学"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-ics-kyjz",
+      "name": "中国农科院作物科学研究所 · 科研进展",
+      "kind": "web_list",
+      "config": {
+        "url": "https://ics.caas.cn/xwdt/kyjz1/index.htm",
+        "parseMode": "html",
+        "itemSelector": "li:has(a[href*=\".htm\"])",
+        "linkSelector": "a.title, a[href*=\"kyjz1/\"]",
+        "titleSelector": "a.title, a[href*=\"kyjz1/\"]",
+        "allowUrlPrefixes": [
+          "https://ics.caas.cn/xwdt/kyjz1/"
+        ],
+        "detail": {
+          "maxFetches": 8,
+          "publishedAtRegex": "(\\d{4}-\\d{2}-\\d{2})",
+          "publishedAtUtcOffset": "+08:00"
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "caas",
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "官方科研",
+        "作物设计育种"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-ias-kyhd",
+      "name": "中国农科院北京畜牧兽医研究所 · 科研活动",
+      "kind": "web_list",
+      "config": {
+        "url": "https://ias.caas.cn/xwzx/kyhd/index.htm",
+        "parseMode": "html",
+        "itemSelector": "li:has(div.date)",
+        "linkSelector": "a.title",
+        "titleSelector": "a.title",
+        "publishedAtSelector": "div.date",
+        "publishedAtUtcOffset": "+08:00",
+        "detail": {
+          "maxFetches": 8
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "caas",
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "官方科研",
+        "畜牧遗传与动物育种"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-cafs-tpxw",
+      "name": "中国水产科学研究院 · 科研与动态",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.cafs.ac.cn/xwxx/tpxw.htm",
+        "parseMode": "html",
+        "itemSelector": "li.df",
+        "linkSelector": "a",
+        "titleSelector": "a",
+        "publishedAtSelector": "span",
+        "publishedAtUtcOffset": "+08:00",
+        "allowUrlPrefixes": [
+          "https://www.cafs.ac.cn/info/"
+        ],
+        "detail": {
+          "maxFetches": 8
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "官方科研",
+        "水产养殖与渔业工程"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-catas-news",
+      "name": "中国热带农业科学院 · 科研与要闻",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.catas.cn/channels/5.html",
+        "parseMode": "html",
+        "itemSelector": "li:has(a[href*=\"/contents/5/\"])",
+        "linkSelector": "a",
+        "titleSelector": "a",
+        "allowUrlPrefixes": [
+          "https://www.catas.cn/contents/5/"
+        ],
+        "detail": {
+          "maxFetches": 8,
+          "publishedAtRegex": "日期：\\s*(\\d{4}-\\d{2}-\\d{2})",
+          "publishedAtUtcOffset": "+08:00",
+          "summarySelector": ".article_con"
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "官方科研",
+        "热带作物与甘蔗研究"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-gxaas-sugarcane",
+      "name": "广西农科院甘蔗研究所 · 桂糖科研与产业",
+      "kind": "web_list",
+      "config": {
+        "url": "http://www.gxaas.net/front/126",
+        "parseMode": "html",
+        "itemSelector": "li:has(.label_datatime)",
+        "linkSelector": "a",
+        "titleSelector": "span.title",
+        "allowUrlPrefixes": [
+          "http://www.gxaas.net/front/detail/126/",
+          "https://www.gxaas.net/front/detail/126/"
+        ],
+        "detail": {
+          "maxFetches": 10,
+          "publishedAtRegex": "(\\d{4}-\\d{2}-\\d{2}\\s+\\d{2}:\\d{2}:\\d{2})",
+          "publishedAtUtcOffset": "+08:00"
+        },
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": "gxaas-sugarcane",
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "官方科研",
+        "甘蔗育种与糖业机械化"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-farmer-news",
+      "name": "中国农网 · 农民日报（农业农村部主管）",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.farmer.com.cn/",
+        "adapter": "farmer_home",
+        "itemSelector": "a[href*=\"/general/0/NEWS\"]:not(.quick-links__item a)",
+        "publishedAtUtcOffset": "+08:00",
+        "sortByPublishedAt": true,
+        "allowUrlPrefixes": [
+          "https://www.farmer.com.cn/general/0/NEWS"
+        ],
+        "detail": {
+          "maxFetches": 10
+        },
+        "_aihot": {
+          "initialBackfillLimit": 12
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 45,
+      "tags": [
+        "部委权威媒体",
+        "农业政策与智慧农业"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-jasb",
+      "name": "Journal of Animal Science and Biotechnology · JASB (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/2049-1891/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 150,
+      "tags": [
+        "核心期刊",
+        "动物基因组与精准养殖"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-frontiers-animal",
+      "name": "Frontiers in Animal Science",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.frontiersin.org/journals/animal-science/rss",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "核心期刊",
+        "智慧畜牧与饲料替代"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-frontiers-vet",
+      "name": "Frontiers in Veterinary Science",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.frontiersin.org/journals/veterinary-science/rss",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "核心期刊",
+        "兽医生物制品与动物健康"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-animal",
+      "name": "Animal · International Journal of Animal Biosciences (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/17517311",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "核心期刊",
+        "畜牧遗传与精准营养"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-aquacult-eng",
+      "name": "Aquacultural Engineering (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/01448609",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "核心期刊",
+        "循环水养殖与智能渔业工程"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-gfi-wp",
+      "name": "Good Food Institute · 替代蛋白与生物制造前沿",
+      "kind": "json_list",
+      "config": {
+        "url": "https://gfi.org/wp-json/wp/v2/posts?per_page=8",
+        "mode": "json_api",
+        "titlePaths": [
+          "title.rendered"
+        ],
+        "urlTemplate": "{raw:link}",
+        "summaryPaths": [
+          "excerpt.rendered"
+        ],
+        "publishedAtPath": "date_gmt",
+        "publishedAtUtcOffset": "+00:00",
+        "externalIdPath": "id",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "专业机构",
+        "替代蛋白与细胞培养肉"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-novacana",
+      "name": "NovaCana · 巴西甘蔗与生物乙醇产业",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.novacana.com/feed",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "专业媒体",
+        "甘蔗与生物乙醇"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-bioresource",
+      "name": "Bioresource Technology (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/09608524",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 150,
+      "tags": [
+        "顶级期刊",
+        "蔗渣精炼与农业生物质"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-mdpi-agriculture",
+      "name": "Agriculture · MDPI (Open Access)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.mdpi.com/rss/journal/agriculture",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "核心期刊",
+        "智慧农机与精准农业"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-mdpi-agronomy",
+      "name": "Agronomy · MDPI (Open Access)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.mdpi.com/rss/journal/agronomy",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "核心期刊",
+        "智慧灌溉与作物农艺"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-plant-genome",
+      "name": "The Plant Genome · ACSESS / Wiley (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1940-3372/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 150,
+      "tags": [
+        "核心期刊",
+        "作物泛基因组与基因编辑"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-mol-breeding",
+      "name": "Molecular Breeding · Springer (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1572-9788/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 150,
+      "tags": [
+        "核心期刊",
+        "分子标记与设计育种"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-crop-science",
+      "name": "Crop Science · ACSESS / Wiley (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1435-0653/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 150,
+      "tags": [
+        "核心期刊",
+        "作物遗传育种与农艺"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-jxb",
+      "name": "Journal of Experimental Botany · JXB (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/1460-2431/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 150,
+      "tags": [
+        "顶级期刊",
+        "植物逆境与光合机理"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-crossref-acs-synbio",
+      "name": "ACS Synthetic Biology (Crossref)",
+      "kind": "json_list",
+      "config": {
+        "url": "https://api.crossref.org/journals/2161-5063/works?filter=from-pub-date:2026-06-01,has-abstract:true&sort=published&order=desc&rows=8",
+        "mode": "json_api",
+        "headers": {
+          "User-Agent": "AgriBioHot/1.0 (mailto:ops@agribiohot.local)"
+        },
+        "itemsPath": "message.items",
+        "titlePaths": [
+          "title.0"
+        ],
+        "urlTemplate": "{raw:URL}",
+        "summaryPaths": [
+          "abstract"
+        ],
+        "summaryIsBody": true,
+        "publishedAtPath": "created.date-time",
+        "externalIdPath": "DOI",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 150,
+      "tags": [
+        "顶级期刊",
+        "合成生物学与细胞工厂"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-sd-plant-sci",
+      "name": "Plant Science (Elsevier)",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://rss.sciencedirect.com/publication/science/01689452",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 150,
+      "tags": [
+        "核心期刊",
+        "植物分子与生理调控"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-nature-chembio",
+      "name": "Nature Chemical Biology",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.nature.com/nchembio.rss",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "顶级期刊",
+        "合成生物与化学生物学"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-hzau-kxyj",
+      "name": "华中农业大学 · 科学研究",
+      "kind": "web_list",
+      "config": {
+        "url": "https://news.hzau.edu.cn/kxyj.htm",
+        "parseMode": "html",
+        "itemSelector": "ul.nylist1 li",
+        "linkSelector": "a",
+        "titleSelector": "h4.l2",
+        "publishedAtUtcOffset": "+08:00",
+        "allowUrlPrefixes": [
+          "https://news.hzau.edu.cn/info/"
+        ],
+        "detail": {
+          "maxFetches": 8,
+          "publishedAtSelector": "div.new_time"
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "官方科研",
+        "作物育种与智慧农业"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-nwafu-xscg",
+      "name": "西北农林科技大学 · 学术成果",
+      "kind": "web_list",
+      "config": {
+        "url": "https://news.nwafu.edu.cn/xscg/index.htm",
+        "parseMode": "html",
+        "itemSelector": "li:has(a.gp-flex)",
+        "linkSelector": "a.gp-flex",
+        "titleSelector": "div.title",
+        "publishedAtUtcOffset": "+08:00",
+        "allowUrlPrefixes": [
+          "https://news.nwafu.edu.cn/xscg/"
+        ],
+        "detail": {
+          "maxFetches": 8,
+          "publishedAtSelector": "meta[name=\"PubDate\"]"
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "官方科研",
+        "旱区农业与畜牧林果"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-cas-tib",
+      "name": "中科院天津工业生物技术研究所 · 科研进展",
+      "kind": "web_list",
+      "config": {
+        "url": "https://tib.cas.cn/xwdt/kyjz/",
+        "parseMode": "html",
+        "itemSelector": "ul.tib-list-box li",
+        "linkSelector": "a",
+        "titleSelector": "a",
+        "publishedAtUtcOffset": "+08:00",
+        "allowUrlPrefixes": [
+          "https://tib.cas.cn/xwdt/kyjz/"
+        ],
+        "detail": {
+          "maxFetches": 6,
+          "publishedAtSelector": "div.time_ly"
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "官方科研",
+        "合成生物与生物制造"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-wur-news",
+      "name": "Wageningen University & Research · 瓦赫宁根大学新闻",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.wur.nl/en/news-wur.htm",
+        "parseMode": "html",
+        "itemSelector": "a[href^=\"/en/news/\"]",
+        "titleSelector": "h2, h3",
+        "publishedAtUtcOffset": "+01:00",
+        "allowUrlPrefixes": [
+          "https://www.wur.nl/en/news/"
+        ],
+        "detail": {
+          "maxFetches": 8
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "官方科研",
+        "全球农业科学与食品系统"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "json-jic-wp",
+      "name": "John Innes Centre · 英国约翰·英尼斯中心",
+      "kind": "json_list",
+      "config": {
+        "url": "https://jic.ac.uk/wp-json/wp/v2/posts?per_page=8",
+        "mode": "json_api",
+        "titlePaths": [
+          "title.rendered"
+        ],
+        "urlTemplate": "{raw:link}",
+        "summaryPaths": [
+          "excerpt.rendered"
+        ],
+        "publishedAtPath": "date_gmt",
+        "publishedAtUtcOffset": "+00:00",
+        "externalIdPath": "id",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "官方科研",
+        "作物遗传与微生物互作"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-physorg-biotech",
+      "name": "Phys.org · Biotechnology & Bioengineering",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://phys.org/rss-feed/biology-news/biotechnology/",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "科学媒体",
+        "生物技术与基因工程"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-carbonbrief-ag",
+      "name": "Carbon Brief · Land, Climate & Food",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.carbonbrief.org/feed/",
+        "ingestNoiseFilter": {
+          "titleWords": [
+            "food",
+            "agriculture",
+            "agricultural",
+            "crop",
+            "crops",
+            "farm",
+            "farming",
+            "land",
+            "soil",
+            "drought",
+            "fertilizer",
+            "forest",
+            "livestock",
+            "methane",
+            "irrigation"
+          ]
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "深度媒体",
+        "气候韧性与粮食系统"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-un-climate-food",
+      "name": "UN News · Climate & Food Security",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml",
+        "ingestNoiseFilter": {
+          "titleWords": [
+            "food",
+            "agriculture",
+            "agricultural",
+            "farmer",
+            "farmers",
+            "crop",
+            "crops",
+            "drought",
+            "hunger",
+            "famine",
+            "water",
+            "soil",
+            "forest",
+            "land",
+            "rural",
+            "harvest"
+          ]
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 90,
+      "tags": [
+        "国际机构",
+        "气候韧性与粮食安全"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-fooddive",
+      "name": "Food Dive · Agribusiness & Supply Chain",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.fooddive.com/feeds/news/",
+        "allowUrlPrefixes": [
+          "https://www.fooddive.com/news/"
+        ],
+        "ingestNoiseFilter": {
+          "titleWords": [
+            "food",
+            "agriculture",
+            "crop",
+            "protein",
+            "farm",
+            "ingredient",
+            "fermentation",
+            "supply",
+            "sugar",
+            "dairy",
+            "grain",
+            "bio",
+            "meat",
+            "plant"
+          ]
+        },
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T2",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "专业媒体",
+        "食品科技与供应链"
+      ],
+      "site_fulltext": true,
+      "syndicate_fulltext": false
+    }
+  ]
+}

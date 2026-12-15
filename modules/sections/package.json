@@ -1,0 +1,22 @@
+{
+  "name": "@aihot/module-sections",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./module.ts",
+    "./agri": "./agri-module.ts",
+    "./server": "./server.ts",
+    "./web": "./web.tsx",
+    "./registry": "./registry.ts",
+    "./types": "./types.ts",
+    "./agri-types": "./agri-types.ts"
+  },
+  "dependencies": {
+    "@aihot/backend": "*",
+    "@aihot/contracts": "*",
+    "@aihot/industry": "*",
+    "@aihot/site": "*",
+    "fastify": "5.12.7",
+    "zod": "4.6.6"
+  }
+}

@@ -1,0 +1,9 @@
+AgriBioHot
+
+This repository contains third-party material governed by their respective terms:
+
+- assets/og-fonts/: Noto Sans CJK SC / Noto Sans SC, SIL Open Font License 1.1 (assets/og-fonts/LICENSE).
+
+The sources configured in industry/sources.json are public feeds of their respective publishers. Content copyright remains with the original publishers; by default the platform displays only structured summaries and links to original articles unless full text is explicitly permitted.
+
+The AgriBioHot name and brand assets belong to their maintainers and are not granted for misleading endorsement under the MIT code license.
